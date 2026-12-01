@@ -15,6 +15,7 @@
 ### 编写规范
 
 - [显式检查 None](check-none-explicitly.zh-CN.md) — 区分缺失值、零和其他有效的假值。
+- [避免可变的参数默认值](avoid-mutable-defaults.zh-CN.md) — 让未传入的列表或字典在每次调用时单独初始化。
 
 ## English
 
@@ -29,3 +30,4 @@ Look up Python syntax, built-in types, and coding guidelines.
 ### Coding guidelines
 
 - [Check for None explicitly](check-none-explicitly.en.md) — Distinguish missing values from zero and other valid falsy values.
+- [Avoid mutable parameter defaults](avoid-mutable-defaults.en.md) — Initialize omitted lists or dictionaries separately on each call.

@@ -11,6 +11,7 @@
 ### 目录
 
 - [按固定数量分批处理](batch-items.zh-CN.md) — 把连续输入切成有限大小的批次，保留最后一批。
+- [按首次出现顺序去重](stable-deduplication.zh-CN.md) — 移除重复项，同时保留第一次出现的顺序。
 
 ## English
 
@@ -21,3 +22,4 @@ Find reusable implementations by task. Each entry explains its inputs, outputs, 
 ### Contents
 
 - [Process items in fixed-size batches](batch-items.en.md) — Split an input stream into bounded batches and keep the final partial batch.
+- [Deduplicate in first-seen order](stable-deduplication.en.md) — Remove duplicates while preserving first-seen order.

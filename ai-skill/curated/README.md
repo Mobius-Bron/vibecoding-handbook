@@ -11,6 +11,7 @@
 ### 目录
 
 - [Web 应用测试](webapp-testing.zh-CN.md) — 使用浏览器自动化验证本地 Web 应用的功能。
+- [协作撰写技术文档](doc-coauthoring.zh-CN.md) — 帮助整理技术规范、设计说明和提案的背景与反馈。
 
 ## English
 
@@ -21,3 +22,4 @@ Record the problem a skill solves, its runtime requirements, and where it is mai
 ### Contents
 
 - [Web application testing](webapp-testing.en.md) — Verify local web application behavior with browser automation.
+- [Co-author technical documents](doc-coauthoring.en.md) — Gather context and reader feedback for specs, design notes, and proposals.

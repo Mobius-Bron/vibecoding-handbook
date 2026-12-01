@@ -11,6 +11,7 @@
 ### 语言特性
 
 - [静态类型与类型推断](static-typing.zh-CN.md) — 给参数和返回值标注类型，并推断局部变量的类型。
+- [用信号组织节点协作](connect-signals.zh-CN.md) — 用信号报告事件，让接收者决定后续动作。
 
 ### 编写规范
 
@@ -25,6 +26,7 @@ Look up GDScript syntax, language features, and guidelines for engine objects in
 ### Language features
 
 - [Static typing and type inference](static-typing.en.md) — Annotate parameter and return types and infer local variable types.
+- [Connect nodes with signals](connect-signals.en.md) — Publish node events and let receivers decide how to react.
 
 ### Coding guidelines
 
